@@ -1,0 +1,7 @@
+{
+  "name": "cicd-demo",
+  "scripts": {
+    "test": "echo 'Tests passed!'",
+    "build": "echo 'Build complete!'"
+  }
+}

@@ -1,0 +1,11 @@
+CONTAINERS - THE SOLUTION
+=========================
+
+What is a Container?
+--------------------
+A lightweight, standalone package that includes:
+✅ Your application code
+✅ All dependencies
+✅ Runtime environment
+✅ Libraries
+✅ Configuration
