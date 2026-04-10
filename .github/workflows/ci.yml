@@ -23,3 +23,7 @@ jobs:
       
       - name: Build application
         run: npm run build
+
+      - name: Deploy to staging
+        run: echo "Deploying to staging environment..."
+        # Here you would add your actual deployment commands, e.g., using scp, rsync, or a deployment tool
